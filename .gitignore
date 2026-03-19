@@ -1,0 +1,29 @@
+# MPLAB X / embedded build outputs
+build/
+dist/
+nbproject/private/
+
+# Generic compiler artifacts
+*.o
+*.obj
+*.d
+*.dep
+*.elf
+*.hex
+*.map
+*.lst
+*.cod
+*.cof
+*.sym
+*.sdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
